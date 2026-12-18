@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OneClip Prototype v0.2</title>
+  <style>
+    body { font-family: 'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+           background: #f3f5f9; color: #0f172a; margin: 0; display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+    .box { background: #fff; border-radius: 24px; padding: 36px 40px; box-shadow: 0 8px 30px rgba(15,23,42,.08); max-width: 520px; width: 90%; }
+    h1 { margin: 0 0 6px; font-size: 26px; letter-spacing: -.02em; }
+    p { color: #64748b; font-size: 14px; margin: 0 0 22px; }
+    a { display: block; text-decoration: none; border-radius: 16px; padding: 16px 18px; margin-bottom: 10px; font-weight: 700; }
+    a.primary { background: #2563eb; color: #fff; }
+    a.secondary { background: #eff6ff; color: #1d4ed8; }
+    small { color: #94a3b8; display: block; font-weight: 500; margin-top: 2px; }
+    .foot { font-size: 12px; color: #94a3b8; margin-top: 18px; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>📎 OneClip <span style="font-size:14px;color:#2563eb">Prototype v0.2</span></h1>
+    <p>부산청년학교 · SD1 핵심 기능 실증 프로토타입 (로컬 실행 · 외부 API 호출 없음)</p>
+    <a class="primary" href="team/chungbaji/">참여자 모바일 웹앱 — 청바지팀<small>team/chungbaji · 모바일 390×844 기준</small></a>
+    <a class="secondary" href="admin/">담당자 PC 관리자 웹<small>admin · 60개 팀 대시보드 · 검토 화면</small></a>
+    <div class="foot">실행: ./serve.sh → http://127.0.0.1:5060 · 데이터: data/oneclip.db (SQLite)</div>
+  </div>
+</body>
+</html>

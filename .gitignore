@@ -1,0 +1,7 @@
+# runtime / build outputs
+data/*.db
+__pycache__/
+*.pyc
+dist-pages/
+.pytest_cache/
+.DS_Store

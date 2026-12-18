@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+<rect width="640" height="640" fill="#eef2f7"/>
+<rect x="14" y="14" width="612" height="612" rx="10" fill="#ffffff" stroke="#d7dee8"/>
+<text x="320.0" y="74" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="26" font-weight="700" fill="#0f172a">세금계산서</text>
+<text x="320.0" y="102" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#64748b">공급자 · 공급받는자 · 공급가액 / 세액</text>
+<line x1="50" y1="122" x2="590" y2="122" stroke="#cbd5e1" stroke-width="2"/>
+<text x="56" y="158" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#64748b">공급가액</text>
+<text x="584" y="158" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="500" fill="#0f172a">- 원</text>
+<text x="56" y="192" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#64748b">세액</text>
+<text x="584" y="192" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="500" fill="#0f172a">- 원</text>
+<rect x="44" y="202" width="552" height="52" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+<text x="62" y="234" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">합계금액</text>
+<text x="578" y="236" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="24" font-weight="800" fill="#1d4ed8">- 원</text>
+<text x="320.0" y="608" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" fill="#94a3b8">OneClip 프로토타입 데모용 문서 (개인정보 미포함)</text>
+</svg>
