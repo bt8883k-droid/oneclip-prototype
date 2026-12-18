@@ -102,6 +102,10 @@ LANDING = """<!doctype html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>OneClip Prototype v0.2</title>
+  <meta name="description" content="참여자는 자료를 올리고, 원클립은 정리하고, 담당자는 확인합니다. (청바지팀·60개 팀 대시보드)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="OneClip · 지원사업 정산 웹앱 (Prototype v0.2)">
+  <meta property="og:description" content="참여자는 자료를 올리고, 원클립은 정리하고, 담당자는 확인합니다. (청바지팀·60개 팀 대시보드)">
   <style>
     body { font-family: 'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
            background: #f3f5f9; color: #0f172a; margin: 0; display: flex; align-items: center; justify-content: center; min-height: 100vh; }
