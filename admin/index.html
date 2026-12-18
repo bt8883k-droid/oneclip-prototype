@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OneClip Admin — 담당자</title>
+  <link rel="stylesheet" href="../static/css/admin.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="logo"><span class="clip">📎</span> OneClip <span class="tag">Admin</span></div>
+      <div class="program-box">
+        <div class="label">사업</div>
+        <div class="name" id="side-program">부산청년학교</div>
+        <div class="deadline" id="side-deadline">정산 마감 D-23</div>
+      </div>
+      <nav class="side-nav">
+        <button class="nav-item active" data-action="go-dashboard">대시보드</button>
+        <a class="nav-item" href="../team/chungbaji/" target="_blank">참여자 화면 보기 ↗</a>
+      </nav>
+      <div class="side-foot">
+        <div class="who">담당자 · <b>SH-00</b></div>
+        <button class="btn-reset" data-action="reset-demo">데모 데이터 초기화</button>
+      </div>
+    </aside>
+    <main class="main" id="main"></main>
+  </div>
+  <div id="toast" class="toast hidden"></div>
+  <script>window.ONECLIP_CONFIG = { mode: 'static', base: '../' };</script>
+  <script src="../static/js/seed-data.js"></script>
+  <script src="../static/js/backend.js"></script>
+  <script src="../static/js/admin.js"></script>
+</body>
+</html>

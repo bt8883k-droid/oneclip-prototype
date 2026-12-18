@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="1002" viewBox="0 0 480 1002">
+<rect width="480" height="1002" fill="#eef2f7"/>
+<rect x="14" y="14" width="452" height="974" rx="10" fill="#ffffff" stroke="#d7dee8"/>
+<text x="240" y="64" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="24" font-weight="800" fill="#0f172a">영수증</text>
+<text x="240" y="94" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15" font-weight="700" fill="#334155">롯데마트 광복점</text>
+<text x="240" y="118" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#64748b">2026-12-15 14:32  ·  카드결제  ·  POS 03</text>
+<line x1="30" y1="136" x2="450" y2="136" stroke="#cbd5e1" stroke-width="2"/>
+<text x="34" y="160" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#94a3b8">품목</text>
+<text x="290" y="160" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#94a3b8">단가×수량</text>
+<text x="360" y="160" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#94a3b8">금액</text>
+<text x="446" y="160" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#94a3b8">할인</text>
+<text x="34" y="186" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">01 생수 500ml(6입)</text>
+<text x="290" y="186" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#475569">3,480×2</text>
+<text x="360" y="186" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">6,960</text>
+<text x="446" y="186" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626">-1,000</text>
+<text x="52" y="209" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" fill="#2563eb">행사 할인</text>
+<text x="34" y="229" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">02 과자 모둠</text>
+<text x="290" y="229" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#475569">4,980×2</text>
+<text x="360" y="229" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">9,960</text>
+<text x="446" y="229" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626">-1,520</text>
+<text x="52" y="252" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" fill="#2563eb">행사 할인</text>
+<text x="34" y="272" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">03 컵라면(5입)</text>
+<text x="290" y="272" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#475569">4,480×1</text>
+<text x="360" y="272" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">4,480</text>
+<text x="446" y="272" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626">-1,000</text>
+<text x="52" y="295" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" fill="#2563eb">행사 할인</text>
+<text x="34" y="315" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">04 사각김밥</text>
+<text x="290" y="315" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#475569">1,200×10</text>
+<text x="360" y="315" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">12,000</text>
+<text x="446" y="315" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#94a3b8">-</text>
+<text x="34" y="342" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">05 바나나 1.5kg</text>
+<text x="290" y="342" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#475569">3,980×1</text>
+<text x="360" y="342" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">3,980</text>
+<text x="446" y="342" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#94a3b8">-</text>
+<text x="34" y="369" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">06 귤(봉)</text>
+<text x="290" y="369" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#475569">5,980×1</text>
+<text x="360" y="369" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">5,980</text>
+<text x="446" y="369" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#94a3b8">-</text>
+<text x="34" y="396" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">07 요구르트 8입</text>
+<text x="290" y="396" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#475569">4,800×1</text>
+<text x="360" y="396" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">4,800</text>
+<text x="446" y="396" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626">-1,200</text>
+<text x="52" y="419" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" fill="#2563eb">행사 할인</text>
+<text x="34" y="439" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">08 종이컵 200개</text>
+<text x="290" y="439" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#475569">2,480×1</text>
+<text x="360" y="439" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">2,480</text>
+<text x="446" y="439" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#94a3b8">-</text>
+<text x="34" y="466" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">09 접시 100개</text>
+<text x="290" y="466" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#475569">1,980×1</text>
+<text x="360" y="466" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">1,980</text>
+<text x="446" y="466" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#94a3b8">-</text>
+<text x="34" y="493" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">10 냅킨 400매</text>
+<text x="290" y="493" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#475569">2,180×1</text>
+<text x="360" y="493" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">2,180</text>
+<text x="446" y="493" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#94a3b8">-</text>
+<text x="34" y="520" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">11 커피믹스 50개입</text>
+<text x="290" y="520" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#475569">7,500×1</text>
+<text x="360" y="520" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">7,500</text>
+<text x="446" y="520" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#94a3b8">-</text>
+<text x="34" y="547" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">12 초코파이 12입</text>
+<text x="290" y="547" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#475569">5,980×2</text>
+<text x="360" y="547" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">11,960</text>
+<text x="446" y="547" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626">-5,980</text>
+<text x="52" y="570" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" fill="#2563eb">1+1 (1개 무료)</text>
+<text x="34" y="590" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">13 감자칩</text>
+<text x="290" y="590" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#475569">3,980×2</text>
+<text x="360" y="590" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">7,960</text>
+<text x="446" y="590" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626">-3,980</text>
+<text x="52" y="613" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" fill="#2563eb">1+1 (1개 무료)</text>
+<text x="34" y="633" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">14 쌀과자</text>
+<text x="290" y="633" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#475569">2,980×1</text>
+<text x="360" y="633" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">2,980</text>
+<text x="446" y="633" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626">-800</text>
+<text x="52" y="656" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" fill="#2563eb">행사 할인</text>
+<text x="34" y="676" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">15 사이다 1.5L</text>
+<text x="290" y="676" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#475569">2,480×2</text>
+<text x="360" y="676" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">4,960</text>
+<text x="446" y="676" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626">-2,480</text>
+<text x="52" y="699" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" fill="#2563eb">1+1 (1개 무료)</text>
+<text x="34" y="719" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">16 도시락김</text>
+<text x="290" y="719" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#475569">1,980×1</text>
+<text x="360" y="719" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#0f172a">1,980</text>
+<text x="446" y="719" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#94a3b8">-</text>
+<line x1="30" y1="736" x2="450" y2="736" stroke="#cbd5e1" stroke-width="2"/>
+<text x="34" y="764" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15" fill="#334155">합계 (할인 전)</text>
+<text x="446" y="764" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15" font-weight="600" fill="#0f172a">92,140원</text>
+<text x="34" y="794" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15" fill="#334155">할인 합계</text>
+<text x="446" y="794" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15" font-weight="600" fill="#dc2626">-17,960원</text>
+<rect x="26" y="810" width="428" height="54" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+<text x="40" y="844" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="17" font-weight="800" fill="#1e3a8a">최종 결제금액</text>
+<text x="440" y="846" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="26" font-weight="800" fill="#1d4ed8">74,180원</text>
+<text x="240" y="946" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#64748b">품목 16건 · 1+1 행사 3건 · 행사 할인 5건</text>
+<text x="240" y="968" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" fill="#94a3b8">OneClip 프로토타입 데모용 문서 (개인정보 미포함)</text>
+</svg>

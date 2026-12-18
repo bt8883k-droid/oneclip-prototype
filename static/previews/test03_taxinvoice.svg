@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="860" viewBox="0 0 640 860">
+<rect width="640" height="860" fill="#eef2f7"/>
+<rect x="14" y="14" width="612" height="832" rx="10" fill="#ffffff" stroke="#d7dee8"/>
+<text x="320.0" y="74" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="26" font-weight="700" fill="#0f172a">세금계산서</text>
+<text x="320.0" y="102" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" fill="#64748b">2026-12-10  ·  공급자: 스튜디오 디자인랩</text>
+<line x1="50" y1="122" x2="590" y2="122" stroke="#cbd5e1" stroke-width="2"/>
+<text x="56" y="158" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#64748b">공급자</text>
+<text x="584" y="158" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="500" fill="#0f172a">스튜디오 디자인랩 (사업자번호 ***-**-*****)</text>
+<text x="56" y="192" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#64748b">공급받는자</text>
+<text x="584" y="192" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="500" fill="#0f172a">청바지팀</text>
+<line x1="56" y1="218" x2="584" y2="218" stroke="#e2e8f0"/>
+<text x="56" y="240" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#64748b">품목</text>
+<text x="584" y="240" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="500" fill="#0f172a">홍보 디자인 개발 용역</text>
+<text x="56" y="274" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#64748b">공급가액</text>
+<text x="584" y="274" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="500" fill="#0f172a">800,000 원</text>
+<text x="56" y="308" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" fill="#64748b">세액 (10%)</text>
+<text x="584" y="308" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="500" fill="#0f172a">80,000 원</text>
+<rect x="44" y="318" width="552" height="52" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+<text x="62" y="350" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">합계금액</text>
+<text x="578" y="352" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="24" font-weight="800" fill="#1d4ed8">880,000원</text>
+<g transform="translate(450,710) rotate(-12)"><rect x="0" y="0" width="150" height="44" rx="8" fill="none" stroke="#dc2626" stroke-width="3"/><text x="75" y="29" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="16" font-weight="800" fill="#dc2626">발행</text></g>
+<text x="320.0" y="828" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" fill="#94a3b8">OneClip 프로토타입 데모용 문서 (개인정보 미포함)</text>
+</svg>

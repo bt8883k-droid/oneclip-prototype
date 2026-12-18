@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>OneClip — 참여자</title>
+  <link rel="stylesheet" href="../../static/css/team.css">
+</head>
+<body>
+  <div class="phone">
+    <header class="app-header">
+      <div class="brand"><span class="clip">📎</span> OneClip</div>
+      <div class="program" id="program-chip">부산청년학교</div>
+    </header>
+    <main id="view" class="view"></main>
+    <nav class="tabbar" id="tabbar"></nav>
+  </div>
+
+  <div id="sheet" class="sheet hidden"></div>
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- 파일 선택용 숨은 입력 -->
+  <input type="file" id="fi-camera" accept="image/*" capture="environment" style="display:none">
+  <input type="file" id="fi-gallery" accept="image/*" multiple style="display:none">
+  <input type="file" id="fi-file" accept=".jpg,.jpeg,.png,.pdf,image/jpeg,image/png,application/pdf" multiple style="display:none">
+  <input type="file" id="fi-doc" accept=".jpg,.jpeg,.png,.pdf,image/jpeg,image/png,application/pdf" style="display:none">
+
+  <script>window.ONECLIP_CONFIG = { mode: 'static', base: '../../' };</script>
+  <script src="../../static/js/seed-data.js"></script>
+  <script src="../../static/js/backend.js"></script>
+  <script src="../../static/js/team.js"></script>
+</body>
+</html>
